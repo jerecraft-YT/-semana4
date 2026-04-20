@@ -1,0 +1,29 @@
+using UnityEngine;
+
+public class Ejercicio1 : MonoBehaviour
+{
+    public int energiaActual = 100;
+    public int costoHabilidad = 10;
+    void Start()
+    {
+        Debug.Log("tienes " +  energiaActual + " de energia");
+
+        if ( energiaActual >= costoHabilidad)
+        {
+            int energiaRestante = energiaActual - costoHabilidad;
+
+            Debug.Log("te queda : " + energiaRestante + " de energia");
+        }
+        else
+        {
+            Debug.Log("no tienes suficiente energia");
+        }
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
