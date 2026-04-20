@@ -1,0 +1,28 @@
+using UnityEngine;
+
+public class Ejercicio2 : MonoBehaviour
+{
+    public bool tieneLlave = true;
+    public bool espacioDisponible = true;
+
+    void Start()
+    {
+        bool puedesAbrirCofre = tieneLlave && espacioDisponible;
+
+        if (puedesAbrirCofre)
+        {
+            Debug.Log("Cofre Abierto");
+        }
+        else
+        {
+            if (!espacioDisponible)
+            {
+                Debug.Log("No puedes abrir el cofre porque no tienes espacio");
+            }
+            else
+            {
+                Debug.Log("No puedes abrir el cofre porque no tienes la llave");
+            }
+        }
+    }
+}
