@@ -1,0 +1,25 @@
+using UnityEngine;
+
+public class Ejercicio3 : MonoBehaviour
+{
+    public int vidaActual = 80;
+    public int dañoRecibido = 50;
+    void Start()
+    {
+        vidaActual -= dañoRecibido;
+
+        if ( vidaActual > 30)
+        {
+            Debug.Log("Jugador Estable");
+        }
+        else if (vidaActual >= 1 && vidaActual <= 30) 
+        {
+            Debug.Log("jugador en Peligro");
+        }
+        else if( vidaActual <= 0)
+        {
+            Debug.Log("Game Over");
+        }
+
+    }
+}
