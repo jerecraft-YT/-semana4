@@ -16,7 +16,7 @@ public class Ejercicio3 : MonoBehaviour
         {
             Debug.Log("jugador en Peligro");
         }
-        else if( vidaActual <= 0)
+        else
         {
             Debug.Log("Game Over");
         }
